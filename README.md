@@ -1,6 +1,6 @@
 # Qwen2.5 Inference Engine
 
-A simple inference engine for the [Qwen2.5-0.5B base model](https://huggingface.co/Qwen/Qwen2.5-0.5B). It loads pretrained weights from a Safetensors file and implements the decoder, tokenizer and generation loop. A benchmark comparing naive greedy decoding with decoding that uses KV caching is presented.
+A simple inference engine for the [Qwen2.5-0.5B base model](https://huggingface.co/Qwen/Qwen2.5-0.5B). It loads pretrained weights from a Safetensors file and implements the decoder, tokenizer and generation. A benchmark comparing naive greedy decoding with decoding that uses KV caching is presented.
 
 ## Quick start
 
