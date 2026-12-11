@@ -61,13 +61,13 @@ The benchmark generates 100 tokens from the same prompt in each mode, running on
 
 ## Implementation
 
-|Component|Where to look|
+|Component|File|
 |-|-|
 |Transformer block, full decoder|[model.py](src/qwen_engine/model.py)|
 |Causal attention (GQA) with the option to enable KV caching|[attention.py](src/qwen_engine/attention.py)|
-|RoPE with simple caching, RMSNorm and FFN that uses SwiGLU as the gate|[rope.py](src/qwen_engine/rope.py) and [layers.py](src/qwen_engine/layers.py)|
+|RoPE with simple caching, RMSNorm and SwiGLU FFN|[rope.py](src/qwen_engine/rope.py) and [layers.py](src/qwen_engine/layers.py)|
 |Greedy decoding and decoding with sampling (temperature, top_k, top_p)|[generation.py](src/qwen_engine/generation.py)|
-|The tokenizer is the same as the one used in the HuggingFace Qwen2.5 implementation|[tokenizer.py](src/tokenizer/tokenizer.py)|
+|A clone of the original Qwen2.5 tokenizer, with basic functionality|[tokenizer.py](src/tokenizer/tokenizer.py)|
 
 ## Tests
 
