@@ -15,7 +15,7 @@ python scripts/download_model.py
 
 The script saves the model weights and other configuration to `models/Qwen2.5-0.5B/`.
 
-## A simple script to test generation
+## A script to test generation
 
 Run this Python example from the repo root. It uses greedy decoding with KV caching enabled.
 
