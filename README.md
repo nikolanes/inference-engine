@@ -44,7 +44,7 @@ output_ids = result_ids[0, input_ids.shape[1]:]
 print(tokenizer.decode(output_ids, skip_special_tokens=True).strip())
 ```
 
-The script prints `Paris.` Increase the field `max_new_tokens` for a longer output. For a single prompt, `generate_sampled_cached` also supports temperature, top-k and top-p sampling. Pass `eos_token_id=tokenizer.eos_token_id` to stop sampling when the model emits its end-of-sequence token.
+The script prints `Paris.` Increase the field `max_new_tokens` for a longer output. Temperature, top-k and top-p sampling are available via the fuction `generate_sampled_cached`. To stop sampling when the model reaches EOS, pass `eos_token_id=tokenizer.eos_token_id`.
 
 ## Compare cached and uncached decoding
 
